@@ -1,5 +1,4 @@
 # javaee-spring-core-demo
-Spring Boot MVC tutorial project covering Thymeleaf fragments and layouts, form handling, model attribute binding, a Book DTO and complex object rendering. Built with a layered architecture (Controller, Service, Repository, DTO, Entity). No database is used at this stage.
 
 A hands-on tutorial project for learning the basics of web development with Spring Boot and Spring MVC. It uses a simple Book example to show how data moves from a web form through the application layers and back to the view.
 
